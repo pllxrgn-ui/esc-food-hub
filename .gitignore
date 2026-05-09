@@ -1,0 +1,10 @@
+.env
+/vendor/
+/node_modules/
+/storage/logs/*.log
+/tmp/
+/output/
+/public/assets/uploads/menu/*
+!/public/assets/uploads/menu/.gitkeep
+.DS_Store
+Thumbs.db
